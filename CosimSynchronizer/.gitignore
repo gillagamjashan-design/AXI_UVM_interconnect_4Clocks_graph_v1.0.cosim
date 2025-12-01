@@ -1,0 +1,6 @@
+# Verilator build artifacts
+obj_*/
+*.vcd
+
+# Swap files
+*.swp

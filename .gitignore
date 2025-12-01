@@ -1,0 +1,44 @@
+# Verilator build artifacts
+obj_dir/
+obj_event/
+obj_cycle/
+*.d
+*.o
+
+# Simulation outputs
+*.vcd
+*.fst
+*.gtkw
+*.log
+
+# Parser artifacts
+ParserRudimentery/parser
+ParserRudimentery/*.o
+verilator_output.xml
+
+# Co-simulation generated files
+tb_cosim/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+.*.swp
+.*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Dashboard artifacts
+dashboard_hw/*.o
